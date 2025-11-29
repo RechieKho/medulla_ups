@@ -1,0 +1,14 @@
+.DS_Store
+**/.DS_Store
+
+~*
+**/~*
+
+*-backups
+**/*-backups
+
+*-cache
+**/*-cache
+
+exports/*
+!exports/.gitkeep
